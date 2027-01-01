@@ -1,3 +1,15 @@
 {
-  "synced": "01 JAN 2027 18:10 IST"
+  "synced": "01 JAN 2027 18:22 IST",
+  "leetcode": {
+    "easy": 66,
+    "medium": 45,
+    "hard": 15,
+    "total": 126
+  },
+  "github": {
+    "stars": 3,
+    "repos": 19,
+    "followers": 4,
+    "active_days": 2
+  }
 }
