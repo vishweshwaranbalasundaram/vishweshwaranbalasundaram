@@ -1,390 +1,167 @@
-
-<!-- ========================================================
-     VISHWESHWARAN V. | PREMIUM DEVELOPER PROFILE
-     Berserk-inspired | Cinematic dark | Cyber terminal
-========================================================= -->
-
 <div align="center">
 
-<img src="assets/profile-banner.svg" width="100%" alt="Vishweshwaran developer banner"/>
+<img src="assets/mc/banner.svg" width="100%" alt="Vishweshwaran V: software engineer, ML and generative AI, in a pixel-art night scene"/>
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=800&color=58A6FF&center=true&vCenter=true&width=750&lines=COMPUTER+SCIENCE+%26+ENGINEERING;SOFTWARE+ENGINEERING;GENERATIVE+AI+%2F+MACHINE+LEARNING;LEARN.+BUILD.+EVOLVE." alt="Animated introduction"/>
-
-<br/><br/>
-
-<a href="https://github.com/vishweshwaranbalasundaram">
-<img src="https://img.shields.io/badge/GITHUB-EXPLORE-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://www.linkedin.com/in/vishweshwaran-v-448a393a9">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://leetcode.com/u/VISHWESHWARANV/">
-<img src="https://img.shields.io/badge/LEETCODE-PRACTICE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/vishweshwaranbalasundaram">
-<img src="https://img.shields.io/badge/PROFILE-VISIT%20GITHUB-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="Visit GitHub profile"/>
-</a>
-
-<br/><br/>
-
-<sub>DISCIPLINE OVER MOTIVATION. PROGRESS OVER PERFECTION.</sub>
+<a href="#about"><img src="assets/mc/hotbar-1.svg" width="84" alt="About"/></a>
+<a href="#stats"><img src="assets/mc/hotbar-2.svg" width="84" alt="Stats"/></a>
+<a href="#builds"><img src="assets/mc/hotbar-3.svg" width="84" alt="Builds"/></a>
+<a href="#achievements"><img src="assets/mc/hotbar-4.svg" width="84" alt="Achievements"/></a>
+<a href="#side-quests"><img src="assets/mc/hotbar-5.svg" width="84" alt="Side quests"/></a>
+<a href="#inventory"><img src="assets/mc/hotbar-6.svg" width="84" alt="Tech stack"/></a>
+<a href="#world"><img src="assets/mc/hotbar-7.svg" width="84" alt="Contribution world"/></a>
+<a href="https://www.linkedin.com/in/vishweshwaran-v-448a393a9"><img src="assets/mc/hotbar-8.svg" width="84" alt="LinkedIn"/></a>
+<a href="https://leetcode.com/u/VISHWESHWARANV/"><img src="assets/mc/hotbar-9.svg" width="84" alt="LeetCode"/></a>
 
 </div>
 
----
+<img src="assets/mc/chat.svg" width="100%" alt="Game chat: Vishweshwaran joined the game. He builds ML systems and backends, released Attend-IQ V2, built AegisKEV to forecast CVE exploitation, is crafting FreshCast on an ESP32-CAM, and is open to SWE and ML internships."/>
 
-## 01 / The Developer Behind the Code
-
-<table>
-<tr>
-<td width="38%" align="center" valign="top">
-
-<img src="assets/berserk-berserk-armor-guts-wallpaper-preview.jpg" width="100%" alt="Guts from Berserk"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/MINDSET-UNBREAKABLE-8B9DFF?style=flat-square&labelColor=111820" alt="Unbreakable mindset"/>
-
-<br/>
-
-<sub>STRUGGLE. ENDURE. EVOLVE.</sub>
-
-</td>
-<td width="62%" valign="middle">
-
-### `vishweshwaran@github:~$ whoami`
-
-I'm **Vishweshwaran V.**, a Computer Science and Engineering student at Rajalakshmi Engineering College, Chennai.
-
-I'm exploring software engineering, intelligent systems, and creative technology while building practical projects and strengthening my fundamentals.
-
-### CURRENT OBJECTIVES
-
-- Software Engineering and problem-solving
-- Generative AI and Machine Learning
-- Full-Stack Web Development
-- Data Structures and Algorithms
-- Building useful, real-world applications
-
-### MY APPROACH
-
-Learn the fundamentals. Build things that work. Understand why they work. Keep improving.
-
-</td>
-</tr>
-</table>
-
----
-
-## 02 / Technology Arsenal
-
+<a name="stats"></a>
 <div align="center">
-
-**PROGRAMMING LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=python,java,c,js,ts&theme=dark" alt="Programming languages"/>
-
-<br/><br/>
-
-**WEB DEVELOPMENT**
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,nodejs&theme=dark" alt="Web development"/>
-
-<br/><br/>
-
-**DATABASES AND TOOLS**
-
-<img src="https://skillicons.dev/icons?i=mysql,firebase,git,github,vscode,figma&theme=dark" alt="Databases and tools"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/EXPLORING-GENERATIVE%20AI-8B9DFF?style=flat-square" alt="Generative AI"/>
-<img src="https://img.shields.io/badge/EXPLORING-MACHINE%20LEARNING-39DDB8?style=flat-square" alt="Machine Learning"/>
-<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20ENGINEERING-58A6FF?style=flat-square" alt="Software engineering"/>
-
+<img src="assets/mc/stats.svg" width="49%" alt="Player stats: LeetCode problems solved by difficulty, GitHub stars, repositories and followers"/>
+<img src="assets/mc/daily.svg" width="49%" alt="Daily status: today's quest, what I'm building and my GitHub activity over the last 10 days"/>
+<br/>
+<sub>Both cards are redrawn every night at 00:00 IST by a GitHub Action in this repo.</sub>
 </div>
 
----
+<img src="assets/mc/biome-plains.svg" width="100%" alt=""/>
 
-## 03 / Selected Projects
+<a name="about"></a>
+## <img src="assets/mc/block-grass.svg" width="30" alt=""/> About me
+
+I'm a Computer Science and Engineering student at **Rajalakshmi Engineering College, Chennai** (class of 2029) and a Tech Associate at **Devs REC**.
+
+I like projects where the result can be checked: ML models evaluated on time-split holdouts with leakage tests, backends with migrations and CI, and guardrails that decide what an AI agent is allowed to do. I'm looking for **software engineering and ML internships**.
+
+- **Focus:** backend engineering, applied ML, and safety layers for LLM agents
+- **Right now:** building FreshCast, an ESP32-CAM project that estimates how many days a fruit has left
+- **Practising:** data structures and algorithms in Java and Python
+
+<img src="assets/mc/biome-desert.svg" width="100%" alt=""/>
+
+<a name="builds"></a>
+## <img src="assets/mc/block-crafting.svg" width="30" alt=""/> Featured builds
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Attend-IQ
+### [AegisKEV](https://github.com/vishweshwaranbalasundaram/AegisKEV)
+**Forecasting which new CVEs will be exploited**
 
-**Smart Attendance Management System**
+<img src="assets/mc/recipe-aegiskev.svg" width="100%" alt="Crafting recipe: Python, LightGBM and FastAPI make AegisKEV"/>
 
-An academic project focused on secure attendance workflows, database persistence, and role-based access.
+Predicts whether a newly published CVE will be added to CISA's Known Exploited Vulnerabilities catalog within 180 days, using only data available the day after disclosure.
 
-`Java` `JDBC` `MySQL` `OOP`
+- LightGBM tuned with Optuna, Platt-calibrated, with split conformal sets that send unclear cases to a human and SHAP explanations for every score
+- 7 anti-leakage guardrails covered by the pytest suite
+- On a 2025–26 holdout the repo reports 0.863 ROC-AUC and 4.1× the PR-AUC of an EPSS-only baseline
+- FastAPI service, Next.js analyst workbench, MLflow tracking, Docker Compose
 
-[EXPLORE REPOSITORY →](https://github.com/vishweshwaranbalasundaram/Attend-IQ)
+`Python` `LightGBM` `FastAPI` `Next.js` `MLflow` `Docker`
 
 </td>
 <td width="50%" valign="top">
 
-### HackTrail
+### [Attend-IQ](https://github.com/vishweshwaranbalasundaram/Attend-IQ)
+**Full-stack attendance platform for students and staff**
 
-**Hackathon Discovery**
+<img src="assets/mc/recipe-attendiq.svg" width="100%" alt="Crafting recipe: Java, Spring Boot and MySQL make Attend-IQ"/>
 
-A project focused on helping developers discover hackathons and explore opportunities to build and compete.
+Started as a Java and JDBC console app and grew into a web platform with separate student and staff workspaces.
 
-`Web Development` `Product Design`
+- Spring Boot REST API that verifies Firebase ID tokens and resolves roles server-side
+- QR check-in with signed, rotating tokens plus server-side geofence and GPS-accuracy checks against proxy attendance
+- On-duty and medical requests, audit logs, attendance eligibility bands
+- MySQL with Flyway migrations; GitHub Actions runs `mvn verify` against MySQL 8.4
 
-[EXPLORE REPOSITORY →](https://github.com/vishweshwaranbalasundaram/hacktrail)
+`Java` `Spring Boot` `MySQL` `Flyway` `Next.js` `Firebase`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### E-commerce Churn Prediction
+### [Paytrix](https://github.com/vishweshwaranbalasundaram/paytrix1)
+**Safety layer between an AI shopping agent and the payment gateway**
 
-**Data Science and Predictive Analytics**
+<img src="assets/mc/recipe-paytrix.svg" width="100%" alt="Crafting recipe: FastAPI, safety policies and a hash-chained ledger make Paytrix"/>
 
-An ML project exploring customer churn prediction and data-driven insights from e-commerce data.
+Built for a Razorpay hackathon. Every purchase an agent attempts goes through a policy kernel before any charge is made.
 
-`Python` `Data Science` `Machine Learning`
+- Agent identity keys, idempotency and replay protection
+- Price sentinel (blocks markups above 10%), velocity governor, intent-to-authority scoring, step-up confirmation
+- SHA-256 hash-chained audit ledger and a receipt proving a blocked charge never reached the gateway
+- FastAPI and SQLAlchemy backend with a Next.js dashboard; payments run against a mock gateway
 
-[EXPLORE REPOSITORY →](https://github.com/vishweshwaranbalasundaram/ecommerce-churn-prediction)
+`Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Next.js`
 
 </td>
 <td width="50%" valign="top">
 
-### SafePay Guard OS
+### [HackTrail](https://github.com/vishweshwaranbalasundaram/hacktrail) · [live](https://hacktrail.vercel.app/)
+**Finder for hackathons and tech events across India**
 
-**Payment Safety Concept**
+<img src="assets/mc/recipe-hacktrail.svg" width="100%" alt="Crafting recipe: HTML, CSS and JavaScript make HackTrail"/>
 
-A project exploring safer payment experiences and software-based protective mechanisms.
+- Filters by state, date range, level and category, with shareable filter links
+- Optional proximity sort using the Haversine distance from your location
+- Reads a live Google Sheet feed and falls back to a hand-checked dataset if the feed is down
+- Scoped search links to Unstop, Devfolio, HackerEarth and Reskilll when a state has no listed event
 
-`Software Engineering` `Security Concepts`
-
-[EXPLORE REPOSITORY →](https://github.com/vishweshwaranbalasundaram/safepay-guard-os)
+`HTML` `CSS` `JavaScript` `Vercel`
 
 </td>
 </tr>
 </table>
 
----
+<img src="assets/mc/biome-snow.svg" width="100%" alt=""/>
 
-## 04 / LeetCode Command Center
+<a name="achievements"></a>
+## <img src="assets/mc/block-gold.svg" width="30" alt=""/> Achievements
 
 <div align="center">
-
-<a href="https://leetcode.com/u/VISHWESHWARANV/">
-<img src="https://leetcard.jacoblin.cool/VISHWESHWARANV?theme=dark&font=Fira%20Code&ext=contest" width="80%" alt="LeetCode statistics"/>
-</a>
-
-<br/><br/>
-
-<a href="https://leetcode.com/u/VISHWESHWARANV/">
-<img src="https://img.shields.io/badge/OPEN%20PROFILE-SOLVE%20PROBLEMS-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="Open LeetCode profile"/>
-</a>
-
+<img src="assets/mc/toast-1.svg" width="49%" alt="Achievement unlocked. HackTrail went live: hackathon finder on Vercel"/>
+<img src="assets/mc/toast-2.svg" width="49%" alt="Achievement unlocked. Attend-IQ V2 released: full-stack attendance portal"/><br/>
+<img src="assets/mc/toast-3.svg" width="49%" alt="Achievement unlocked. Leakage-proof model: AegisKEV's 7 guardrails, tested"/>
+<img src="assets/mc/toast-4.svg" width="49%" alt="Achievement unlocked. Hackathon build: Paytrix for a Razorpay hackathon"/><br/>
+<img src="assets/mc/toast-5.svg" width="49%" alt="Achievement unlocked. Internship quest: QSkill AI/ML, Dec 2026 to Jan 2027"/>
+<img src="assets/mc/toast-6.svg" width="49%" alt="Achievement unlocked. Team player: Tech Associate at Devs REC"/><br/>
 </div>
 
----
+<img src="assets/mc/biome-nether.svg" width="100%" alt=""/>
 
-## 05 / Contribution Universe
+<a name="side-quests"></a>
+## <img src="assets/mc/block-amethyst.svg" width="30" alt=""/> Side quests
 
-<div align="center">
+| | Project | What it is | Stack |
+|---|---|---|---|
+| <img src="assets/mc/block-lapis.svg" width="36" alt=""/> | [SONA](https://github.com/vishweshwaranbalasundaram/SONA) | Simulation-based 6G radio access network research prototype: ML reliability predictions, link adaptation and scheduling across OFDM, MIMO and OFDMA links, with a Streamlit dashboard | `Python` `scikit-learn` `Sionna` `Streamlit` |
+| <img src="assets/mc/block-redstone.svg" width="36" alt=""/> | [SafePay Guard OS](https://github.com/vishweshwaranbalasundaram/safepay-guard-os) · [live](https://vishweshwaranbalasundaram.github.io/safepay-guard-os/) | Designathon prototype that flags scam messages, fake links and QR fraud, with a rule-based assistant | `JavaScript` `Firebase` |
+| <img src="assets/mc/block-tnt.svg" width="36" alt=""/> | [Ghost Escape](https://github.com/vishweshwaranbalasundaram/ghost-escape) | Pinch a pixel ghost on screen with your hand and drag it into a real 8×8 LED matrix | `MediaPipe` `Web Serial` `Arduino` |
+| <img src="assets/mc/block-gold.svg" width="36" alt=""/> | [E-commerce churn prediction](https://github.com/vishweshwaranbalasundaram/ecommerce-churn-prediction) | Customer churn pipeline on the UCI Online Retail data, with a Streamlit dashboard | `Python` `scikit-learn` `Streamlit` |
+| <img src="assets/mc/block-crafting.svg" width="36" alt=""/> | [QSkill AI/ML internship](https://github.com/vishweshwaranbalasundaram/QSkill-AIML-Internship) | Internship tasks: Iris classification, SMS spam detection, house price regression | `Python` `scikit-learn` |
 
-<sub>EVERY COMMIT BUILDS THE NEXT LEVEL</sub>
+<a name="inventory"></a>
+## <img src="assets/mc/block-diamond.svg" width="30" alt=""/> Inventory
 
-<br/><br/>
+<img src="assets/mc/inventory.svg" width="100%" alt="Tech stack. Languages: Python, Java, TypeScript, JavaScript, SQL, C. ML and data: LightGBM, scikit-learn, pandas, NumPy, SHAP, Optuna, MLflow. Backend: FastAPI, Spring Boot, SQLAlchemy, JDBC, Flyway, REST. Frontend: Next.js, React, Tailwind, Streamlit. Data and ops: MySQL, PostgreSQL, Firebase, Docker, GitHub Actions, Vercel."/>
+
+<img src="assets/mc/biome-end.svg" width="100%" alt=""/>
+
+<a name="world"></a>
+## <img src="assets/mc/block-emerald.svg" width="30" alt=""/> Contribution world
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg"/>
 <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green.svg"/>
-<img src="profile-3d-contrib/profile-green.svg" width="100%" alt="3D GitHub contribution graph"/>
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution graph"/>
 </picture>
-
-<br/><br/>
-
-<sub>CONSISTENCY IS BUILT ONE DAY AT A TIME.</sub>
-
-</div>
-
----
-
-## 06 / The Commit Trail
-
-<div align="center">
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-view.svg"/>
-<source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-season.svg"/>
-<img src="profile-3d-contrib/profile-season.svg" width="100%" alt="GitHub contribution visualization"/>
-</picture>
-
-</div>
-
----
-
-## 07 / The Black Swordsman — Developer Console
-
-<div align="center">
-
-<img src="assets/profile-video-preview.gif" width="720" alt="Guts — Berserk cinematic animation"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/CORE-ONLINE-00F5A0?style=for-the-badge&labelColor=080808" alt="Core online"/>
-<img src="https://img.shields.io/badge/PROTOCOL-BERSERK-FF1744?style=for-the-badge&labelColor=080808" alt="Berserk protocol"/>
-<img src="https://img.shields.io/badge/MODE-UNBREAKABLE-8B5CF6?style=for-the-badge&labelColor=080808" alt="Unbreakable mode"/>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=1400&pause=500&color=FF365E&center=true&vCenter=true&width=800&height=40&lines=%5BSYSTEM+BOOT%5D+INITIALIZING...;%5BACCESS%5D+IDENTITY+VERIFIED;%5BPROCESS%5D+LOADING+DEVELOPER+ENVIRONMENT;%5BCORE%5D+GENERATIVE+AI+MODULES+DETECTED;%5BSTATUS%5D+MISSION+INCOMPLETE.+KEEP+BUILDING." alt="Animated system boot sequence"/>
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### `// SYSTEM STATUS`
-
-```text
-┌──────────────────────────────┐
-│ SUBJECT  : VISHWESHWARAN      │
-│ CLASS    : DEVELOPER          │
-│ SYSTEM   : ONLINE             │
-│ MINDSET  : UNBREAKABLE        │
-│ MODE     : CONTINUOUS BUILD   │
-└──────────────────────────────┘
-```
-
-<img src="https://img.shields.io/badge/ENGINEERING-ACTIVE-00F5A0?style=flat-square" alt="Engineering active"/>
-<img src="https://img.shields.io/badge/GENAI-EXPLORING-8B5CF6?style=flat-square" alt="Generative AI exploring"/>
-<img src="https://img.shields.io/badge/DSA-TRAINING-00D9FF?style=flat-square" alt="DSA training"/>
-
-</td>
-<td width="50%" valign="top">
-
-### `// MISSION DIRECTIVES`
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=1700&pause=500&color=00F5A0&vCenter=true&width=400&height=140&lines=%3E+master+the+fundamentals;%3E+solve+the+hard+problems;%3E+build+intelligent+systems;%3E+turn+ideas+into+software;%3E+never+stop+improving." alt="Animated developer mission directives"/>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-### `// THE STRUGGLE CONTINUES`
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2200&pause=700&color=FF365E&center=true&vCenter=true&width=780&height=70&lines=NO+SHORTCUTS.+ONLY+PROGRESS.;BUILD.+FAIL.+LEARN.+REBUILD.;DISCIPLINE+OVER+MOTIVATION.;THE+MISSION+IS+NOT+OVER." alt="Animated Berserk-inspired motto"/>
-
-<br/>
-
-<sub>EVERY BUG IS A BATTLE. EVERY PROJECT IS PROGRESS.</sub>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/01-LEARN-8B5CF6?style=for-the-badge&labelColor=080808" alt="Learn"/>
-<img src="https://img.shields.io/badge/02-BUILD-00D9FF?style=for-the-badge&labelColor=080808" alt="Build"/>
-<img src="https://img.shields.io/badge/03-EVOLVE-FF365E?style=for-the-badge&labelColor=080808" alt="Evolve"/>
-
-</div>
-
----
-
-## 08 / Contribution Snake
-
-<div align="center">
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vishweshwaranbalasundaram/vishweshwaranbalasundaram/output/github-contribution-grid-snake-dark.svg"/>
 <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vishweshwaranbalasundaram/vishweshwaranbalasundaram/output/github-contribution-grid-snake.svg"/>
-<img src="https://raw.githubusercontent.com/vishweshwaranbalasundaram/vishweshwaranbalasundaram/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
+<img src="https://raw.githubusercontent.com/vishweshwaranbalasundaram/vishweshwaranbalasundaram/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake"/>
 </picture>
 
-</div>
-
----
-
-## 09 / GitHub Analytics
-
-<div align="center">
-
-<a href="https://github.com/vishweshwaranbalasundaram">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=vishweshwaranbalasundaram&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub profile statistics"/>
-</a>
-
-<a href="https://github.com/vishweshwaranbalasundaram">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishweshwaranbalasundaram&layout=compact&theme=transparent&hide_border=true" alt="Most-used programming languages"/>
-</a>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=vishweshwaranbalasundaram&theme=transparent&hide_border=true" width="80%" alt="GitHub contribution streak"/>
-
-</div>
-
----
-
-## 10 / Current Learning Path
-
-<table>
-<tr>
-<td width="33%" align="center" valign="top">
-
-### SOFTWARE
-
-Programming fundamentals, Java, Python, DSA, and maintainable code.
-
-</td>
-<td width="33%" align="center" valign="top">
-
-### INTELLIGENCE
-
-Machine Learning, Generative AI, RAG, and agentic systems.
-
-</td>
-<td width="33%" align="center" valign="top">
-
-### ENGINEERING
-
-React, Next.js, backend APIs, databases, and complete applications.
-
-</td>
-</tr>
-</table>
-
----
-
-## 11 / Connect
-
-<div align="center">
-
-Interested in software engineering, AI, open source, or building something useful? Let's connect.
-
-<br/><br/>
-
-<a href="https://github.com/vishweshwaranbalasundaram">
-<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-</a>
-<a href="https://www.linkedin.com/in/vishweshwaran-v-448a393a9">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-</a>
-<a href="https://leetcode.com/u/VISHWESHWARANV/">
-<img src="https://img.shields.io/badge/LeetCode-Keep%20Practising-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-</a>
-
-<br/><br/>
-
-<sub>DESIGNED WITH INTENT · BUILT WITH CURIOSITY · IMPROVED WITH EVERY COMMIT</sub>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:102A43,100:00F5D4&height=120&section=footer" width="100%" alt="Dark cyan footer"/>
-
-</div>
+<img src="assets/mc/footer.svg" width="100%" alt="Thanks for visiting my world. Come back tomorrow for a new daily quest."/>
